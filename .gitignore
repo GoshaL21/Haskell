@@ -1,0 +1,6 @@
+dist-newstyle/
+build/
+*.hi
+*.o
+demo
+.DS_Store
